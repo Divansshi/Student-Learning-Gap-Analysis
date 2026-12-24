@@ -1,0 +1,12 @@
+,Low,Medium,High
+mistakes,1775.21,1778.97,1777.56
+labels_right,0.798,0.628,0.487
+always_guess_commonest,0.385,0.385,0.383
+students_given_a_main_reason,0.792,0.761,0.721
+main_reason_right,0.785,0.643,0.522
+found: Possible misconception,0.81,0.596,0.457
+correct when labelled: Possible misconception,0.876,0.668,0.51
+found: Knowledge gap,0.954,0.799,0.608
+correct when labelled: Knowledge gap,0.709,0.575,0.481
+found: Rushed,0.559,0.432,0.359
+correct when labelled: Rushed,0.908,0.716,0.464

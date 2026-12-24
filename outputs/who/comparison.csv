@@ -1,0 +1,9 @@
+students,method,struggled_of_20,groups_better_than_lowest_marks,groups_same,groups_worse,struggled_in_group_of_150
+All eligible students,Picking at random,5.157,0.0,0.0,1.0,38.68
+All eligible students,Lowest marks first,15.138,0.0,1.0,0.0,38.68
+All eligible students,Points rule,14.009,0.158,0.223,0.619,38.68
+All eligible students,Logistic regression,15.375,0.334,0.538,0.128,38.68
+At least 5 confidence scores,Picking at random,5.255,0.0,0.0,1.0,39.41
+At least 5 confidence scores,Lowest marks first,15.206,0.0,1.0,0.0,39.41
+At least 5 confidence scores,Points rule,13.869,0.14,0.165,0.695,39.41
+At least 5 confidence scores,Logistic regression,15.469,0.319,0.578,0.103,39.41

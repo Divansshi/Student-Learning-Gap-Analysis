@@ -1,0 +1,28 @@
+noise,true_reason,label,mistakes,share_of_true_reason
+Low,Knowledge gap,Knowledge gap,125787,0.954
+Low,Knowledge gap,Possible misconception,3405,0.026
+Low,Knowledge gap,Rushed,2612,0.02
+Low,Possible misconception,Knowledge gap,22334,0.17
+Low,Possible misconception,Possible misconception,106251,0.81
+Low,Possible misconception,Rushed,2579,0.02
+Low,Rushed,Knowledge gap,29381,0.319
+Low,Rushed,Possible misconception,11630,0.126
+Low,Rushed,Rushed,51063,0.555
+Medium,Knowledge gap,Knowledge gap,105073,0.799
+Medium,Knowledge gap,Possible misconception,18857,0.143
+Medium,Knowledge gap,Rushed,7610,0.058
+Medium,Possible misconception,Knowledge gap,45119,0.343
+Medium,Possible misconception,Possible misconception,78445,0.596
+Medium,Possible misconception,Rushed,8129,0.062
+Medium,Rushed,Knowledge gap,32638,0.353
+Medium,Rushed,Possible misconception,20194,0.218
+Medium,Rushed,Rushed,39729,0.429
+High,Knowledge gap,Knowledge gap,79780,0.608
+High,Knowledge gap,Possible misconception,32762,0.25
+High,Knowledge gap,Rushed,18631,0.142
+High,Possible misconception,Knowledge gap,51600,0.392
+High,Possible misconception,Possible misconception,60070,0.457
+High,Possible misconception,Rushed,19815,0.151
+High,Rushed,Knowledge gap,34755,0.374
+High,Rushed,Possible misconception,24856,0.268
+High,Rushed,Rushed,33243,0.358

@@ -1,0 +1,25 @@
+method,struggled,slots
+Picking at random,2.579,10
+Lowest marks first,8.097,10
+Points rule,6.767,10
+Logistic regression,8.291,10
+Picking at random,3.868,15
+Lowest marks first,11.817,15
+Points rule,10.166,15
+Logistic regression,12.025,15
+Picking at random,5.157,20
+Lowest marks first,15.138,20
+Points rule,14.009,20
+Logistic regression,15.375,20
+Picking at random,6.447,25
+Lowest marks first,18.095,25
+Points rule,17.538,25
+Logistic regression,18.274,25
+Picking at random,7.736,30
+Lowest marks first,20.675,30
+Points rule,20.43,30
+Logistic regression,20.805,30
+Picking at random,10.315,40
+Lowest marks first,24.915,40
+Points rule,24.717,40
+Logistic regression,24.937,40

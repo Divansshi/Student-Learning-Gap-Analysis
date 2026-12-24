@@ -1,0 +1,28 @@
+Noise,True reason,Label given,Outcome,Percent of mistakes
+1 Low,Knowledge gap,Knowledge gap,Right label,95.4
+1 Low,Knowledge gap,Possible misconception,Wrong label,2.6
+1 Low,Knowledge gap,Rushed,Wrong label,2.0
+1 Low,Possible misconception,Knowledge gap,Wrong label,17.0
+1 Low,Possible misconception,Possible misconception,Right label,81.0
+1 Low,Possible misconception,Rushed,Wrong label,2.0
+1 Low,Rushed,Knowledge gap,Wrong label,31.9
+1 Low,Rushed,Possible misconception,Wrong label,12.6
+1 Low,Rushed,Rushed,Right label,55.5
+2 Medium,Knowledge gap,Knowledge gap,Right label,79.9
+2 Medium,Knowledge gap,Possible misconception,Wrong label,14.3
+2 Medium,Knowledge gap,Rushed,Wrong label,5.8
+2 Medium,Possible misconception,Knowledge gap,Wrong label,34.3
+2 Medium,Possible misconception,Possible misconception,Right label,59.6
+2 Medium,Possible misconception,Rushed,Wrong label,6.2
+2 Medium,Rushed,Knowledge gap,Wrong label,35.3
+2 Medium,Rushed,Possible misconception,Wrong label,21.8
+2 Medium,Rushed,Rushed,Right label,42.9
+3 High,Knowledge gap,Knowledge gap,Right label,60.8
+3 High,Knowledge gap,Possible misconception,Wrong label,25.0
+3 High,Knowledge gap,Rushed,Wrong label,14.2
+3 High,Possible misconception,Knowledge gap,Wrong label,39.2
+3 High,Possible misconception,Possible misconception,Right label,45.7
+3 High,Possible misconception,Rushed,Wrong label,15.1
+3 High,Rushed,Knowledge gap,Wrong label,37.4
+3 High,Rushed,Possible misconception,Wrong label,26.8
+3 High,Rushed,Rushed,Right label,35.8

@@ -1,0 +1,241 @@
+Student,Correct,Likely reason,Based on,What to do,Question,Time against usual pace,Answer type,Kind,Result,How sure,Reason check,Percent correct,Percent confident,Percent right reason,Share of answers,Answers,Ring
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 01,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 02,0 to 0.5,Rushed,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 03,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 04,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 05,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 06,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 07,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 08,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 09,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 10,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 11,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 01,0%,Knowledge gap,12 mistakes,Go over the basics,Question 12,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 01,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 02,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 03,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 04,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 05,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 06,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 07,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 08,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 09,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 10,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 11,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 02,8%,Possible misconception,11 mistakes,Reteach the idea,Question 12,0.5 to 0.75,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 01,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 02,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 03,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 04,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 05,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 06,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 07,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 08,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 09,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 10,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 11,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 03,8%,Possible misconception,11 mistakes,Reteach the idea,Question 12,1 to 1.25,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 01,Over 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 02,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 03,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 04,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 05,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 06,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 07,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 08,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 09,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 10,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 11,0 to 0.5,Rushed,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 04,17%,Possible misconception,10 mistakes,Reteach the idea,Question 12,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,Over 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,Over 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 05,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0.75 to 1,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,1.25 to 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 06,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,Over 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 07,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,1 to 1.25,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.5 to 0.75,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 08,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,Over 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.5 to 0.75,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 09,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,Over 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 10,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0 to 0.5,Rushed,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,1 to 1.25,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 11,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,0.75 to 1,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0 to 0.5,Rushed,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,Over 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,1 to 1.25,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 12,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,1.25 to 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 13,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,1.25 to 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 14,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 01,Over 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 02,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 03,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 04,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 05,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 06,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 07,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 08,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 09,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 10,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 11,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 15,17%,Knowledge gap,10 mistakes,Go over the basics,Question 12,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 01,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 02,1 to 1.25,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 03,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 04,0.75 to 1,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 05,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 06,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 07,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 08,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 09,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 10,1.25 to 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 11,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 16,25%,Possible misconception,9 mistakes,Reteach the idea,Question 12,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 01,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 02,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 03,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 04,0.75 to 1,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 05,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 06,1 to 1.25,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 07,0 to 0.5,Rushed,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 08,0.75 to 1,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 09,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 10,0.5 to 0.75,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 11,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 17,25%,Knowledge gap,9 mistakes,Go over the basics,Question 12,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 01,1 to 1.25,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 02,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 03,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 04,0 to 0.5,Rushed,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 05,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 06,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 07,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 08,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 09,1.25 to 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 10,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 11,0.5 to 0.75,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0
+Simulated 18,25%,Possible misconception,9 mistakes,Reteach the idea,Question 12,1.25 to 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 01,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 02,0.5 to 0.75,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 03,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 04,1.25 to 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 05,0.5 to 0.75,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 06,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 07,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 08,Over 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 09,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 10,1.25 to 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 11,1 to 1.25,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 19,25%,Knowledge gap,9 mistakes,Go over the basics,Question 12,1 to 1.25,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 01,1.25 to 1.5,Knowledge gap,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 02,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 03,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 04,Over 1.5,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 05,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 06,1 to 1.25,Secure,Right answer,Right,Sure,Wrong,100,,,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 07,Over 1.5,Shaky,Right answer,Right,Unsure,Wrong,100,,,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 08,0 to 0.5,Rushed,Mistake,Wrong,Unsure,Right,0,0.0,100.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 09,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 10,0.75 to 1,Knowledge gap,Mistake,Wrong,Unsure,Wrong,0,0.0,0.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 11,Over 1.5,Possible misconception,Mistake,Wrong,Sure,Wrong,0,100.0,0.0,8.333333,1,0
+Simulated 20,25%,Possible misconception,9 mistakes,Reteach the idea,Question 12,0.75 to 1,Possible misconception,Mistake,Wrong,Sure,Right,0,100.0,100.0,8.333333,1,0

@@ -1,0 +1,13 @@
+# Eedi data and student rows
+data/
+*.twb
+*.twbx
+!tableau/simulated_dashboard.twbx
+*.hyper
+*.duckdb
+
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.~*.twbr
