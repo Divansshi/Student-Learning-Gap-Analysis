@@ -14,6 +14,22 @@
   A teacher has time to see 20 students this week. This project picks which 20, suggests a likely reason for each student's mistakes, and tests both steps on real maths quiz answers and on simulated students.
 </p>
 
+<p align="center">
+  <a href="https://public.tableau.com/app/profile/divansshi.mukunthan/viz/StudentLearningGapAnalysissimulateddata/Weeklylist"><img src="https://img.shields.io/badge/▶_Live_demo-Tableau_Public-F8A5C2?style=for-the-badge" /></a>
+</p>
+
+---
+
+## 🎬 Demo
+
+<p align="center">
+  <a href="https://public.tableau.com/app/profile/divansshi.mukunthan/viz/StudentLearningGapAnalysissimulateddata/Weeklylist"><img src="docs/demo/simulated-dashboard.png" alt="Dashboard listing 20 simulated students, with a likely reason and an action for each, the questions they got wrong and how fast they answered" width="880" /></a>
+</p>
+
+<p align="center">
+  <sub>Every student in the live demo is made up. Click a student's bar to see only their answers, or open "Does it work" to see how often the reasons were right.</sub>
+</p>
+
 ---
 
 ## ✨ What it does
@@ -146,7 +162,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-**Simulated students only** (no download needed):
+**Simulated students only** (no download needed). The finished dashboard is already in the repo as `tableau/simulated_dashboard.twbx`, and these commands rebuild it:
 
 ```bash
 python src/check_labels_on_simulation.py
@@ -154,7 +170,7 @@ python src/simulated_dashboard.py
 python tableau/build_simulated_workbook.py
 ```
 
-Then open `tableau/simulated_dashboard.twbx` in Tableau.
+Open it in Tableau and choose Window > Presentation Mode, so the page buttons work.
 
 **Everything:**
 
@@ -200,10 +216,11 @@ src/
 tableau/
   build_workbook.py                 dashboard for the real students (kept private)
   build_simulated_workbook.py       dashboard for the simulated students
+  simulated_dashboard.twbx          that dashboard, ready to open
   workbook.py                       parts both dashboards share
   background.py                     draws the sidebar and cards
 tests/                              checks on the reason rules
-docs/                               decisions and product memo
+docs/                               decisions, product memo and demo screenshot
 outputs/                            summary results
 ```
 
